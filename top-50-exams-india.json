@@ -1,0 +1,2652 @@
+[
+  {
+    "id": "neet-ug",
+    "name": "National Eligibility cum Entrance Test (Undergraduate)",
+    "shortName": "NEET UG",
+    "category": "Medical",
+    "conductingBody": "NTA",
+    "level": "national",
+    "eligibility": "12th pass",
+    "mode": "offline",
+    "frequency": "annual",
+    "applicantsApprox": 2276069,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://neet.nta.nic.in/",
+    "sourceUrl": "https://neet.nta.nic.in/",
+    "lastVerified": "2026-12-09",
+    "description": "MBBS, BDS and other covered undergraduate health programmes",
+    "eligibilityNotes": "Class 12 with the prescribed science subjects and English.",
+    "applicantsSource": {
+      "cycle": "2025",
+      "measure": "registrations",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2025/06/2025061472.pdf"
+    },
+    "cycle": "2027"
+  },
+  {
+    "id": "jee-main",
+    "name": "Joint Entrance Examination (Main)",
+    "shortName": "JEE Main",
+    "category": "Engineering",
+    "conductingBody": "NTA",
+    "level": "national",
+    "eligibility": "12th pass",
+    "mode": "mixed",
+    "frequency": "twice a year",
+    "applicantsApprox": 1539848,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "confirmed",
+    "officialUrl": "https://jeemain.nta.nic.in/",
+    "sourceUrl": "https://www.nta.gov.in/uploads/202610241890224107_99f99f3e0d.pdf#page=6",
+    "lastVerified": "2026-12-09",
+    "description": "Engineering, architecture and planning admissions at participating institutes. The B.E./B.Tech. paper is also a qualifying route for JEE Advanced.",
+    "aliases": [
+      "JEE Mains"
+    ],
+    "modeNotes": "Computer-based for most papers. The B.Arch. drawing section is on paper.",
+    "applicantsSource": {
+      "cycle": "2025 Paper 1, both sessions",
+      "measure": "unique registrations",
+      "sourceUrl": "https://nta.ac.in/Download/Notice/Notice_20250419125449.pdf#page=5"
+    },
+    "stages": [
+      {
+        "id": "session-1",
+        "name": "Session 1",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": "2026-10-24",
+          "registrationEnd": "2026-11-22",
+          "admitCard": "2027-01-13",
+          "examStart": "2027-01-20",
+          "examEnd": "2027-01-28",
+          "result": null
+        },
+        "dateStatus": "confirmed",
+        "sourceUrl": "https://www.nta.gov.in/uploads/202610241890224107_99f99f3e0d.pdf#page=6",
+        "examDates": [
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24",
+          "2027-01-28"
+        ],
+        "notes": "The late-fee application window closed on 26 November 2026."
+      },
+      {
+        "id": "session-2",
+        "name": "Session 2",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": "2027-01-05",
+          "registrationEnd": "2027-02-03",
+          "admitCard": "2027-03-25",
+          "examStart": "2027-04-02",
+          "examEnd": "2027-04-07",
+          "result": null
+        },
+        "dateStatus": "confirmed",
+        "sourceUrl": "https://www.nta.gov.in/uploads/202610241890224107_99f99f3e0d.pdf#page=6",
+        "notes": "The bulletin lists 4–7 February 2027 for late-fee applications."
+      }
+    ]
+  },
+  {
+    "id": "cuet-ug",
+    "name": "Common University Entrance Test (Undergraduate)",
+    "shortName": "CUET UG",
+    "category": "University Admissions",
+    "conductingBody": "NTA",
+    "level": "national",
+    "eligibility": "12th pass",
+    "mode": "online",
+    "frequency": "annual",
+    "applicantsApprox": 1354699,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://cuet.nta.nic.in/",
+    "sourceUrl": "https://cuet.nta.nic.in/",
+    "lastVerified": "2026-12-09",
+    "description": "Undergraduate admissions at central and other participating universities",
+    "applicantsSource": {
+      "cycle": "2025",
+      "measure": "registrations",
+      "sourceUrl": "https://sansad.in/getFile/annex/268/AU339_556xyY.pdf?source=pqars#page=1"
+    },
+    "cycle": "2027"
+  },
+  {
+    "id": "jee-advanced",
+    "name": "Joint Entrance Examination (Advanced)",
+    "shortName": "JEE Advanced",
+    "category": "Engineering",
+    "conductingBody": "IITs",
+    "level": "national",
+    "eligibility": "12th pass",
+    "mode": "online",
+    "frequency": "annual",
+    "applicantsApprox": 187223,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": "2027-05-23",
+      "examEnd": "2027-05-23",
+      "result": null
+    },
+    "dateStatus": "confirmed",
+    "officialUrl": "https://jeeadv.ac.in/",
+    "sourceUrl": "https://jeeadv.ac.in/documents/JEEAdv2027PressRelease.pdf",
+    "lastVerified": "2026-12-09",
+    "description": "Undergraduate programmes at the IITs",
+    "eligibilityNotes": "Class 12 and the applicable JEE Main qualification or another route specified in the brochure.",
+    "applicantsSource": {
+      "cycle": "2025",
+      "measure": "registrations",
+      "sourceUrl": "https://iitk.ac.in/jee-advanced-2025-results"
+    },
+    "cycle": "2027"
+  },
+  {
+    "id": "cuet-pg",
+    "name": "Common University Entrance Test (Postgraduate)",
+    "shortName": "CUET PG",
+    "category": "University Admissions",
+    "conductingBody": "NTA",
+    "level": "national",
+    "eligibility": "graduate",
+    "mode": "online",
+    "frequency": "annual",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": "2027-03-02",
+      "examEnd": "2027-03-31",
+      "result": null
+    },
+    "dateStatus": "tentative",
+    "officialUrl": "https://www.nta.gov.in/exams/cuet-pg/",
+    "sourceUrl": "https://www.nta.gov.in/cms/uploads/Notice_20261026114247_73f1cc0d10.pdf",
+    "lastVerified": "2026-12-09",
+    "description": "Postgraduate admissions at participating universities",
+    "cycle": "2027",
+    "examDates": [
+      "2027-03-02",
+      "2027-03-03",
+      "2027-03-04",
+      "2027-03-05",
+      "2027-03-08",
+      "2027-03-09",
+      "2027-03-12",
+      "2027-03-15",
+      "2027-03-16",
+      "2027-03-17",
+      "2027-03-18",
+      "2027-03-19",
+      "2027-03-24",
+      "2027-03-25",
+      "2027-03-29",
+      "2027-03-30",
+      "2027-03-31"
+    ]
+  },
+  {
+    "id": "gate",
+    "name": "Graduate Aptitude Test in Engineering",
+    "shortName": "GATE",
+    "category": "Engineering",
+    "conductingBody": "IISc and IITs",
+    "level": "national",
+    "eligibility": "graduate",
+    "mode": "online",
+    "frequency": "annual",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": "2026-09-02",
+      "registrationEnd": "2026-10-05",
+      "admitCard": null,
+      "examStart": "2027-02-06",
+      "examEnd": "2027-02-21",
+      "result": "2027-03-19"
+    },
+    "dateStatus": "confirmed",
+    "officialUrl": "https://gate2027.iitm.ac.in/",
+    "sourceUrl": "https://gate2027.iitm.ac.in/important_dates",
+    "lastVerified": "2026-12-09",
+    "description": "Postgraduate and research programmes. Some public-sector employers use GATE scores in recruitment.",
+    "eligibilityNotes": "Eligible candidates include students in the third year or higher of an approved undergraduate degree.",
+    "cycle": "2027",
+    "examDates": [
+      "2027-02-06",
+      "2027-02-07",
+      "2027-02-13",
+      "2027-02-14",
+      "2027-02-20",
+      "2027-02-21"
+    ],
+    "notes": "Regular deadline shown. The late-fee window closed on 12 October 2026 and a special late-fee window closed on 16 October 2026."
+  },
+  {
+    "id": "cat",
+    "name": "Common Admission Test",
+    "shortName": "CAT",
+    "category": "Management",
+    "conductingBody": "IIMs",
+    "level": "national",
+    "eligibility": "graduate",
+    "mode": "online",
+    "frequency": "annual",
+    "applicantsApprox": 295000,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://iimcat.ac.in/",
+    "sourceUrl": "https://iimcat.ac.in/",
+    "lastVerified": "2026-12-09",
+    "description": "MBA and other management programmes at IIMs and participating institutions",
+    "applicantsSource": {
+      "cycle": "2025",
+      "measure": "approximate eligible registrations",
+      "sourceUrl": "https://cdn.digialm.com/per/g06/pub/32842/EForms/image/CAT2025/CAT_2025_Media_Release_01_Dec_2025.pdf"
+    },
+    "cycle": "2027"
+  },
+  {
+    "id": "xat",
+    "name": "Xavier Aptitude Test",
+    "shortName": "XAT",
+    "category": "Management",
+    "conductingBody": "XLRI",
+    "level": "national",
+    "eligibility": "graduate",
+    "mode": "online",
+    "frequency": "annual",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": "2026-07-15",
+      "registrationEnd": "2026-12-11",
+      "admitCard": "2026-12-20",
+      "examStart": "2027-01-03",
+      "examEnd": "2027-01-03",
+      "result": null
+    },
+    "dateStatus": "confirmed",
+    "officialUrl": "https://xatonline.in/",
+    "sourceUrl": "https://xatonline.in/",
+    "lastVerified": "2026-12-09",
+    "description": "MBA and PGDM admissions at XLRI and other participating institutions",
+    "cycle": "2027",
+    "dateStatusByField": {
+      "admitCard": "tentative"
+    }
+  },
+  {
+    "id": "cmat",
+    "name": "Common Management Admission Test",
+    "shortName": "CMAT",
+    "category": "Management",
+    "conductingBody": "NTA",
+    "level": "national",
+    "eligibility": "graduate",
+    "mode": "online",
+    "frequency": "annual",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": "2026-11-23",
+      "registrationEnd": "2026-12-20",
+      "admitCard": null,
+      "examStart": "2027-02-07",
+      "examEnd": "2027-02-07",
+      "result": null
+    },
+    "dateStatus": "tentative",
+    "officialUrl": "https://cmat.nta.nic.in/",
+    "sourceUrl": "https://nta.ac.in/Download/Notice/Notice_20261123210726.pdf",
+    "lastVerified": "2026-12-09",
+    "description": "Management admissions at institutions that accept CMAT scores",
+    "cycle": "2027",
+    "dateStatusByField": {
+      "registrationStart": "confirmed",
+      "registrationEnd": "confirmed"
+    },
+    "dateSources": {
+      "examStart": "https://www.nta.gov.in/cms/uploads/Notice_20261026114247_73f1cc0d10.pdf",
+      "examEnd": "https://www.nta.gov.in/cms/uploads/Notice_20261026114247_73f1cc0d10.pdf"
+    }
+  },
+  {
+    "id": "neet-pg",
+    "name": "National Eligibility cum Entrance Test (Postgraduate)",
+    "shortName": "NEET PG",
+    "category": "Medical",
+    "conductingBody": "NBEMS",
+    "level": "national",
+    "eligibility": "graduate",
+    "mode": "online",
+    "frequency": "annual",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://webdisk.natboard.edu.in/viewnbeexam?exam=neetpg",
+    "sourceUrl": "https://webdisk.natboard.edu.in/viewnbeexam?exam=neetpg",
+    "lastVerified": "2026-12-09",
+    "description": "Admission to covered MD, MS, postgraduate diploma and post-MBBS DNB programmes",
+    "eligibilityNotes": "MBBS, registration and internship requirements apply.",
+    "cycle": "2027"
+  },
+  {
+    "id": "ini-cet",
+    "name": "Institute of National Importance Combined Entrance Test",
+    "shortName": "INI-CET",
+    "category": "Medical",
+    "conductingBody": "AIIMS New Delhi",
+    "level": "national",
+    "eligibility": "graduate",
+    "mode": "online",
+    "frequency": "twice a year",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "confirmed",
+    "officialUrl": "https://www.aiimsexams.ac.in/landingpage/key-dates",
+    "sourceUrl": "https://www.aiimsmangalagiri.edu.in/wp-content/uploads/2026/10/INICET-PROSPECTUS-Part-A.pdf#page=31",
+    "lastVerified": "2026-12-09",
+    "description": "Postgraduate medical and dental admissions at participating Institutes of National Importance",
+    "eligibilityNotes": "MBBS or BDS and internship requirements apply according to the programme.",
+    "stages": [
+      {
+        "id": "january-session",
+        "name": "January session",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": "2026-09-16",
+          "registrationEnd": "2026-10-13",
+          "admitCard": "2026-10-26",
+          "examStart": "2026-11-01",
+          "examEnd": "2026-11-01",
+          "result": "2026-11-06"
+        },
+        "dateStatus": "confirmed",
+        "sourceUrl": "https://www.aiimsmangalagiri.edu.in/wp-content/uploads/2026/10/INICET-PROSPECTUS-Part-A.pdf#page=31",
+        "dateSources": {
+          "result": "https://aiimsexams.ac.in/result/6aaab710c7a01ed08da4242d"
+        },
+        "notes": "January 2027 is the admission session label. The exam was scheduled for November 2026."
+      },
+      {
+        "id": "july-session",
+        "name": "July session",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://www.aiimsexams.ac.in/landingpage/key-dates"
+      }
+    ]
+  },
+  {
+    "id": "clat",
+    "name": "Common Law Admission Test",
+    "shortName": "CLAT",
+    "category": "Law",
+    "conductingBody": "Consortium of NLUs",
+    "level": "national",
+    "eligibility": "12th pass",
+    "mode": "offline",
+    "frequency": "annual",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "confirmed",
+    "officialUrl": "https://clat2027.consortiumofnlus.ac.in/",
+    "sourceUrl": "https://clat2027.consortiumofnlus.ac.in/clat-2027/ug-instructions.html",
+    "lastVerified": "2026-12-09",
+    "description": "Five-year integrated law degrees and LL.M. programmes at participating institutions. Track UG and PG as distinct variants.",
+    "aliases": [
+      "CLAT UG",
+      "CLAT PG"
+    ],
+    "eligibilityLevels": [
+      "12th pass",
+      "graduate"
+    ],
+    "eligibilityNotes": "Class 12 or equivalent for UG. An LL.B. or equivalent is required for PG.",
+    "stages": [
+      {
+        "id": "ug",
+        "name": "CLAT UG",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": "2026-08-03",
+          "registrationEnd": "2026-10-31",
+          "admitCard": "2026-11-21",
+          "examStart": "2026-12-06",
+          "examEnd": "2026-12-06",
+          "result": null
+        },
+        "dateStatus": "confirmed",
+        "sourceUrl": "https://clat2027.consortiumofnlus.ac.in/clat-2027/ug-instructions.html",
+        "eligibility": "12th pass",
+        "dateSources": {
+          "admitCard": "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_c257b3f8ebd4418cb494aac198f3ef42_54157.pdf"
+        }
+      },
+      {
+        "id": "pg",
+        "name": "CLAT PG",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": "2026-08-03",
+          "registrationEnd": "2026-10-31",
+          "admitCard": "2026-11-21",
+          "examStart": "2026-12-06",
+          "examEnd": "2026-12-06",
+          "result": null
+        },
+        "dateStatus": "confirmed",
+        "sourceUrl": "https://clat2027.consortiumofnlus.ac.in/clat-2027/pg-instructions.html",
+        "eligibility": "graduate",
+        "dateSources": {
+          "admitCard": "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_c257b3f8ebd4418cb494aac198f3ef42_54157.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "id": "iit-jam",
+    "name": "Joint Admission Test for Masters",
+    "shortName": "IIT JAM",
+    "category": "Science",
+    "conductingBody": "IITs",
+    "level": "national",
+    "eligibility": "graduate",
+    "mode": "online",
+    "frequency": "annual",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": "2026-09-11",
+      "registrationEnd": "2026-10-24",
+      "admitCard": null,
+      "examStart": "2027-02-14",
+      "examEnd": "2027-02-14",
+      "result": "2027-03-18"
+    },
+    "dateStatus": "confirmed",
+    "officialUrl": "https://www.jam.iitkgp.ac.in/",
+    "sourceUrl": "https://www.jam.iitkgp.ac.in/",
+    "lastVerified": "2026-12-09",
+    "description": "M.Sc. and related postgraduate programmes at IITs and other participating institutions",
+    "cycle": "2027"
+  },
+  {
+    "id": "niftee",
+    "name": "National Institute of Fashion Technology Entrance Examination",
+    "shortName": "NIFTEE",
+    "category": "Design",
+    "conductingBody": "NTA",
+    "level": "national",
+    "eligibility": "12th pass",
+    "mode": "mixed",
+    "frequency": "annual",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "confirmed",
+    "officialUrl": "https://exams.nta.nic.in/NIFTEE/",
+    "sourceUrl": "https://www.nta.gov.in/uploads/NIFTEE_dc54ee0680.pdf#page=6",
+    "lastVerified": "2026-12-09",
+    "description": "Undergraduate and postgraduate fashion, design, technology and management programmes at NIFT",
+    "aliases": [
+      "NIFT Entrance Exam"
+    ],
+    "eligibilityLevels": [
+      "12th pass",
+      "graduate"
+    ],
+    "eligibilityNotes": "Class 12 or equivalent for most UG programmes. PG and lateral-entry requirements vary by programme.",
+    "modeNotes": "The General Ability Test is computer-based and the Creative Ability Test is on paper where required.",
+    "stages": [
+      {
+        "id": "entrance-exam",
+        "name": "Entrance examination (UG and PG)",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": "2026-10-16",
+          "registrationEnd": "2026-11-24",
+          "admitCard": "2027-01-04",
+          "examStart": "2027-01-10",
+          "examEnd": "2027-01-10",
+          "result": null
+        },
+        "dateStatus": "confirmed",
+        "sourceUrl": "https://www.nta.gov.in/uploads/NIFTEE_dc54ee0680.pdf#page=6",
+        "dateSources": {
+          "registrationEnd": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/20261114479976305.pdf"
+        },
+        "notes": "The late-fee application window closed on 29 November 2026."
+      },
+      {
+        "id": "second-stage",
+        "name": "Situation test, studio test or interview where applicable",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://www.nta.gov.in/uploads/NIFTEE_dc54ee0680.pdf#page=6",
+        "notes": "The bulletin lists provisional months by programme. Exact dates are pending."
+      }
+    ]
+  },
+  {
+    "id": "bitsat",
+    "name": "BITS Admission Test",
+    "shortName": "BITSAT",
+    "category": "Engineering",
+    "conductingBody": "BITS Pilani",
+    "level": "national",
+    "eligibility": "12th pass",
+    "mode": "online",
+    "frequency": "annual",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://www.bits-pilani.ac.in/bitsat",
+    "sourceUrl": "https://admissions.bits-pilani.ac.in/FD/downloads/BITSAT-2026_Brochure.pdf",
+    "lastVerified": "2026-12-09",
+    "description": "Admissions to integrated first-degree programmes at BITS Pilani.",
+    "aliases": [
+      "Birla Institute of Technology and Science Admission Test"
+    ],
+    "cycle": "2027"
+  },
+  {
+    "id": "uceed",
+    "name": "Undergraduate Common Entrance Examination for Design",
+    "shortName": "UCEED",
+    "category": "Design",
+    "conductingBody": "IIT Bombay",
+    "level": "national",
+    "eligibility": "12th pass",
+    "mode": "mixed",
+    "frequency": "annual",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": "2026-10-01",
+      "registrationEnd": "2026-11-05",
+      "admitCard": "2027-01-01",
+      "examStart": "2027-01-17",
+      "examEnd": "2027-01-17",
+      "result": "2027-03-06"
+    },
+    "dateStatus": "confirmed",
+    "officialUrl": "https://www.uceed.iitb.ac.in/2027/",
+    "sourceUrl": "https://www.uceed.iitb.ac.in/2027/",
+    "lastVerified": "2026-12-09",
+    "description": "B.Des. admissions at participating institutes.",
+    "modeNotes": "Part A is computer-based. Part B is answered in a booklet at the test centre.",
+    "cycle": "2027",
+    "dateSources": {
+      "admitCard": "https://www.uceed.iitb.ac.in/2027/admit-card.html"
+    },
+    "notes": "The late-fee application window closed on 10 November 2026."
+  },
+  {
+    "id": "ssc-stenographer",
+    "name": "Stenographer Grade C and D Examination",
+    "shortName": "SSC Stenographer",
+    "category": "Government Jobs",
+    "conductingBody": "SSC",
+    "level": "national",
+    "eligibility": "12th pass",
+    "mode": "mixed",
+    "frequency": "annual",
+    "applicantsApprox": 470038,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://ssc.gov.in/for-candidates/examination-calendar",
+    "sourceUrl": "https://ssc.gov.in/for-candidates/examination-calendar",
+    "lastVerified": "2026-12-09",
+    "description": "Stenographer posts in central ministries and offices.",
+    "modeNotes": "The written exam is computer-based. A stenography skill test follows.",
+    "applicantsSource": {
+      "cycle": "2024",
+      "measure": "completed applications",
+      "sourceUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/AnnualReport/Annual%20Report%202024-25%20in%20English.pdf#page=20"
+    },
+    "stages": [
+      {
+        "id": "cbt",
+        "name": "Computer-based test",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://ssc.gov.in/for-candidates/examination-calendar"
+      },
+      {
+        "id": "skill-test",
+        "name": "Skill test",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://ssc.gov.in/for-candidates/examination-calendar"
+      }
+    ]
+  },
+  {
+    "id": "ca-foundation",
+    "name": "Chartered Accountants Foundation Examination",
+    "shortName": "CA Foundation",
+    "category": "Professional Qualifications",
+    "conductingBody": "ICAI",
+    "level": "national",
+    "eligibility": "12th pass",
+    "mode": "offline",
+    "frequency": "three times a year",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "confirmed",
+    "officialUrl": "https://www.icai.org/category/examination-students/2",
+    "sourceUrl": "https://icai.org/post/24478",
+    "lastVerified": "2026-12-09",
+    "description": "Entry-level examination on the Foundation route to the CA qualification",
+    "historicalParticipation": {
+      "count": 117458,
+      "cycle": "September 2026",
+      "measure": "appeared",
+      "sourceUrl": "https://www.icai.org/post/prc-ca-result-foundation-sep2026"
+    },
+    "stages": [
+      {
+        "id": "january-session",
+        "name": "January sitting",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": "2026-11-03",
+          "registrationEnd": "2026-11-16",
+          "admitCard": null,
+          "examStart": "2027-01-03",
+          "examEnd": "2027-01-09",
+          "result": null
+        },
+        "dateStatus": "confirmed",
+        "sourceUrl": "https://icai.org/post/24478",
+        "examDates": [
+          "2027-01-03",
+          "2027-01-05",
+          "2027-01-07",
+          "2027-01-09"
+        ],
+        "notes": "Regular deadline shown. The late-fee application window closed on 19 November 2026."
+      },
+      {
+        "id": "may-session",
+        "name": "May sitting",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://www.icai.org/post/exam"
+      },
+      {
+        "id": "september-session",
+        "name": "September sitting",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://www.icai.org/post/exam"
+      }
+    ]
+  },
+  {
+    "id": "ssc-cgl",
+    "name": "Combined Graduate Level Examination",
+    "shortName": "SSC CGL",
+    "category": "Government Jobs",
+    "conductingBody": "SSC",
+    "level": "national",
+    "eligibility": "graduate",
+    "mode": "online",
+    "frequency": "annual",
+    "applicantsApprox": 3673757,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://ssc.gov.in/for-candidates/examination-calendar",
+    "sourceUrl": "https://ssc.gov.in/for-candidates/examination-calendar",
+    "lastVerified": "2026-12-09",
+    "description": "Graduate-level posts in central ministries, departments and organisations",
+    "applicantsSource": {
+      "cycle": "2024",
+      "measure": "completed applications",
+      "sourceUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/AnnualReport/Annual%20Report%202024-25%20in%20English.pdf#page=20"
+    },
+    "stages": [
+      {
+        "id": "tier-1",
+        "name": "Tier I",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://ssc.gov.in/for-candidates/examination-calendar"
+      },
+      {
+        "id": "tier-2",
+        "name": "Tier II",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://ssc.gov.in/for-candidates/examination-calendar"
+      }
+    ]
+  },
+  {
+    "id": "ssc-chsl",
+    "name": "Combined Higher Secondary Level Examination",
+    "shortName": "SSC CHSL",
+    "category": "Government Jobs",
+    "conductingBody": "SSC",
+    "level": "national",
+    "eligibility": "12th pass",
+    "mode": "online",
+    "frequency": "annual",
+    "applicantsApprox": 2909016,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://ssc.gov.in/for-candidates/examination-calendar",
+    "sourceUrl": "https://ssc.gov.in/for-candidates/examination-calendar",
+    "lastVerified": "2026-12-09",
+    "description": "Class 12-level central government posts such as clerical and data entry roles",
+    "applicantsSource": {
+      "cycle": "2024",
+      "measure": "completed applications",
+      "sourceUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/AnnualReport/Annual%20Report%202024-25%20in%20English.pdf#page=20"
+    },
+    "stages": [
+      {
+        "id": "tier-1",
+        "name": "Tier I",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://ssc.gov.in/for-candidates/examination-calendar"
+      },
+      {
+        "id": "tier-2",
+        "name": "Tier II",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://ssc.gov.in/for-candidates/examination-calendar"
+      }
+    ]
+  },
+  {
+    "id": "ssc-mts",
+    "name": "Multi-Tasking Staff and Havaldar Examination",
+    "shortName": "SSC MTS and Havaldar",
+    "category": "Government Jobs",
+    "conductingBody": "SSC",
+    "level": "national",
+    "eligibility": "10th pass",
+    "mode": "online",
+    "frequency": "annual",
+    "applicantsApprox": 5744713,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://ssc.gov.in/for-candidates/examination-calendar",
+    "sourceUrl": "https://ssc.gov.in/for-candidates/examination-calendar",
+    "lastVerified": "2026-12-09",
+    "description": "Class 10-level support posts and Havaldar recruitment in specified departments",
+    "applicantsSource": {
+      "cycle": "2024",
+      "measure": "completed applications",
+      "sourceUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/AnnualReport/Annual%20Report%202024-25%20in%20English.pdf#page=20"
+    },
+    "stages": [
+      {
+        "id": "cbt",
+        "name": "Computer-based test",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://ssc.gov.in/for-candidates/examination-calendar"
+      },
+      {
+        "id": "physical-test",
+        "name": "Physical test (Havaldar)",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://ssc.gov.in/for-candidates/examination-calendar"
+      }
+    ]
+  },
+  {
+    "id": "ssc-gd",
+    "name": "Constable (General Duty) Examination",
+    "shortName": "SSC GD Constable",
+    "category": "Government Jobs",
+    "conductingBody": "SSC",
+    "level": "national",
+    "eligibility": "10th pass",
+    "mode": "online",
+    "frequency": "annual",
+    "applicantsApprox": 5269512,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://ssc.gov.in/for-candidates/examination-calendar",
+    "sourceUrl": "https://ssc.gov.in/for-candidates/examination-calendar",
+    "lastVerified": "2026-12-09",
+    "description": "Constable and rifleman recruitment in the forces listed in the cycle’s notice",
+    "aliases": [
+      "SSC GD Constable"
+    ],
+    "applicantsSource": {
+      "cycle": "2025",
+      "measure": "completed applications",
+      "sourceUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/AnnualReport/Annual%20Report%202024-25%20in%20English.pdf#page=20"
+    },
+    "stages": [
+      {
+        "id": "cbt",
+        "name": "Computer-based test",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://ssc.gov.in/for-candidates/examination-calendar",
+        "notes": "The SSC calendar listed a provisional January–March 2027 window. Exact dates are pending."
+      },
+      {
+        "id": "physical-test",
+        "name": "Physical test",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://ssc.gov.in/for-candidates/examination-calendar"
+      }
+    ]
+  },
+  {
+    "id": "ssc-cpo",
+    "name": "Sub-Inspector in Delhi Police and Central Armed Police Forces Examination",
+    "shortName": "SSC CPO",
+    "category": "Government Jobs",
+    "conductingBody": "SSC",
+    "level": "national",
+    "eligibility": "graduate",
+    "mode": "online",
+    "frequency": "annual",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://ssc.gov.in/for-candidates/examination-calendar",
+    "sourceUrl": "https://ssc.gov.in/for-candidates/examination-calendar",
+    "lastVerified": "2026-12-09",
+    "description": "Sub-inspector recruitment in Delhi Police and the CAPFs",
+    "stages": [
+      {
+        "id": "paper-1",
+        "name": "Paper I",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://ssc.gov.in/for-candidates/examination-calendar"
+      },
+      {
+        "id": "paper-2",
+        "name": "Paper II",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://ssc.gov.in/for-candidates/examination-calendar"
+      }
+    ]
+  },
+  {
+    "id": "ssc-je",
+    "name": "Junior Engineer Examination",
+    "shortName": "SSC JE",
+    "category": "Government Jobs",
+    "conductingBody": "SSC",
+    "level": "national",
+    "eligibility": "diploma / ITI",
+    "mode": "online",
+    "frequency": "annual",
+    "applicantsApprox": 477824,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://ssc.gov.in/for-candidates/examination-calendar",
+    "sourceUrl": "https://ssc.gov.in/for-candidates/examination-calendar",
+    "lastVerified": "2026-12-09",
+    "description": "Civil, mechanical and electrical engineering posts in participating central organisations",
+    "eligibilityLevels": [
+      "diploma / ITI",
+      "graduate"
+    ],
+    "applicantsSource": {
+      "cycle": "2024",
+      "measure": "completed applications",
+      "sourceUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/AnnualReport/Annual%20Report%202024-25%20in%20English.pdf#page=20"
+    },
+    "stages": [
+      {
+        "id": "paper-1",
+        "name": "Paper I",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://ssc.gov.in/for-candidates/examination-calendar"
+      },
+      {
+        "id": "paper-2",
+        "name": "Paper II",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://ssc.gov.in/for-candidates/examination-calendar"
+      }
+    ]
+  },
+  {
+    "id": "rrb-group-d",
+    "name": "Level 1 recruitment",
+    "shortName": "RRB Group D",
+    "category": "Railways",
+    "conductingBody": "Railway Recruitment Boards",
+    "level": "national",
+    "eligibility": "10th pass",
+    "mode": "online",
+    "frequency": "by recruitment cycle",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://rrb.indianrailways.gov.in/",
+    "sourceUrl": "https://www.rrbcdg.gov.in/2025-09-level1.php",
+    "lastVerified": "2026-12-09",
+    "description": "Railway posts such as Track Maintainer, Pointsman and various assistant roles",
+    "aliases": [
+      "Railway Group D",
+      "RRB Level 1"
+    ],
+    "eligibilityLevels": [
+      "10th pass",
+      "diploma / ITI"
+    ],
+    "historicalParticipation": {
+      "count": 10828261,
+      "cycle": "2024 recruitment notices",
+      "measure": "Candidates listed for CBT",
+      "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2287637&lang=2&reg=48"
+    },
+    "stages": [
+      {
+        "id": "cbt",
+        "name": "Computer-based test",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://www.rrbcdg.gov.in/2025-09-level1.php"
+      },
+      {
+        "id": "physical-test",
+        "name": "Physical test",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://www.rrbcdg.gov.in/2025-09-level1.php"
+      }
+    ]
+  },
+  {
+    "id": "rrb-ntpc-graduate",
+    "name": "Non-Technical Popular Categories (Graduate)",
+    "shortName": "RRB NTPC Graduate",
+    "category": "Railways",
+    "conductingBody": "Railway Recruitment Boards",
+    "level": "national",
+    "eligibility": "graduate",
+    "mode": "online",
+    "frequency": "by recruitment cycle",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://rrb.indianrailways.gov.in/",
+    "sourceUrl": "https://rrb.indianrailways.gov.in/",
+    "lastVerified": "2026-12-09",
+    "description": "Graduate-level railway posts such as Station Master and Goods Train Manager",
+    "historicalParticipation": {
+      "count": 5841774,
+      "cycle": "2024 recruitment notices",
+      "measure": "Candidates listed for Stage 1 CBT",
+      "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2287637&lang=2&reg=48"
+    },
+    "stages": [
+      {
+        "id": "cbt-1",
+        "name": "Computer-based test, Stage 1",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://rrb.indianrailways.gov.in/"
+      },
+      {
+        "id": "cbt-2",
+        "name": "Computer-based test, Stage 2",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://rrb.indianrailways.gov.in/"
+      }
+    ]
+  },
+  {
+    "id": "rrb-ntpc-undergraduate",
+    "name": "Non-Technical Popular Categories (Undergraduate)",
+    "shortName": "RRB NTPC Undergraduate",
+    "category": "Railways",
+    "conductingBody": "Railway Recruitment Boards",
+    "level": "national",
+    "eligibility": "12th pass",
+    "mode": "online",
+    "frequency": "by recruitment cycle",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://rrb.indianrailways.gov.in/",
+    "sourceUrl": "https://rrb.indianrailways.gov.in/",
+    "lastVerified": "2026-12-09",
+    "description": "Class 12-level railway posts such as ticket clerks and junior clerks",
+    "historicalParticipation": {
+      "count": 6327473,
+      "cycle": "2024 recruitment notices",
+      "measure": "Candidates listed for Stage 1 CBT",
+      "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2287637&lang=2&reg=48"
+    },
+    "stages": [
+      {
+        "id": "cbt-1",
+        "name": "Computer-based test, Stage 1",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://rrb.indianrailways.gov.in/"
+      },
+      {
+        "id": "cbt-2",
+        "name": "Computer-based test, Stage 2",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://rrb.indianrailways.gov.in/"
+      }
+    ]
+  },
+  {
+    "id": "rrb-alp",
+    "name": "Assistant Loco Pilot recruitment",
+    "shortName": "RRB ALP",
+    "category": "Railways",
+    "conductingBody": "Railway Recruitment Boards",
+    "level": "national",
+    "eligibility": "diploma / ITI",
+    "mode": "online",
+    "frequency": "by recruitment cycle",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://rrb.indianrailways.gov.in/",
+    "sourceUrl": "https://rrb.indianrailways.gov.in/",
+    "lastVerified": "2026-12-09",
+    "description": "Assistant Loco Pilot posts",
+    "eligibilityNotes": "Check notified ITI trades, apprenticeship qualifications and eligible engineering diplomas or degrees.",
+    "historicalParticipation": {
+      "count": 1840347,
+      "cycle": "2024 recruitment notices",
+      "measure": "Candidates listed for Stage 1 CBT",
+      "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2287637&lang=2&reg=48"
+    },
+    "stages": [
+      {
+        "id": "cbt-1",
+        "name": "Computer-based test, Stage 1",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://rrb.indianrailways.gov.in/"
+      },
+      {
+        "id": "cbt-2",
+        "name": "Computer-based test, Stage 2",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://rrb.indianrailways.gov.in/"
+      }
+    ]
+  },
+  {
+    "id": "rrb-technician",
+    "name": "Technician recruitment",
+    "shortName": "RRB Technician",
+    "category": "Railways",
+    "conductingBody": "Railway Recruitment Boards",
+    "level": "national",
+    "eligibility": "diploma / ITI",
+    "mode": "online",
+    "frequency": "by recruitment cycle",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://rrb.indianrailways.gov.in/",
+    "sourceUrl": "https://www.rrbcdg.gov.in/employment-notices.php",
+    "lastVerified": "2026-12-09",
+    "description": "Railway technician posts across notified grades and trades",
+    "eligibilityLevels": [
+      "diploma / ITI",
+      "graduate"
+    ],
+    "historicalParticipation": {
+      "count": 2699892,
+      "cycle": "2024 recruitment notices",
+      "measure": "Candidates listed for CBT",
+      "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2287637&lang=2&reg=48"
+    },
+    "cycle": "2027"
+  },
+  {
+    "id": "rrb-je",
+    "name": "Junior Engineer recruitment",
+    "shortName": "RRB JE",
+    "category": "Railways",
+    "conductingBody": "Railway Recruitment Boards",
+    "level": "national",
+    "eligibility": "diploma / ITI",
+    "mode": "online",
+    "frequency": "by recruitment cycle",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://rrb.indianrailways.gov.in/",
+    "sourceUrl": "https://rrb.indianrailways.gov.in/",
+    "lastVerified": "2026-12-09",
+    "description": "Railway junior engineer posts and related posts listed in the recruitment notice",
+    "eligibilityLevels": [
+      "diploma / ITI",
+      "graduate"
+    ],
+    "eligibilityNotes": "Check the relevant engineering diploma or degree required for each post.",
+    "historicalParticipation": {
+      "count": 1101266,
+      "cycle": "2024 recruitment notices",
+      "measure": "Candidates listed for Stage 1 CBT, JE / DMS / CMA",
+      "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2287637&lang=2&reg=48"
+    },
+    "stages": [
+      {
+        "id": "cbt-1",
+        "name": "Computer-based test, Stage 1",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://rrb.indianrailways.gov.in/"
+      },
+      {
+        "id": "cbt-2",
+        "name": "Computer-based test, Stage 2",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://rrb.indianrailways.gov.in/"
+      }
+    ]
+  },
+  {
+    "id": "rpf-constable",
+    "name": "Railway Protection Force Constable (Executive) recruitment",
+    "shortName": "RPF Constable",
+    "category": "Railways",
+    "conductingBody": "Railway Recruitment Boards",
+    "level": "national",
+    "eligibility": "10th pass",
+    "mode": "online",
+    "frequency": "by recruitment cycle",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://rrb.indianrailways.gov.in/",
+    "sourceUrl": "https://www.rrbcdg.gov.in/uploads/2024/RPF02-CONS/CEN%202024-02%20RPF-Const.pdf",
+    "lastVerified": "2026-12-09",
+    "description": "Constable posts in the Railway Protection Force and Railway Protection Special Force",
+    "historicalParticipation": {
+      "count": 4530288,
+      "cycle": "2024 recruitment notices",
+      "measure": "Candidates listed for CBT",
+      "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2287637&lang=2&reg=48"
+    },
+    "stages": [
+      {
+        "id": "cbt",
+        "name": "Computer-based test",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://www.rrbcdg.gov.in/uploads/2024/RPF02-CONS/CEN%202024-02%20RPF-Const.pdf"
+      },
+      {
+        "id": "physical-test",
+        "name": "Physical test",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://www.rrbcdg.gov.in/uploads/2024/RPF02-CONS/CEN%202024-02%20RPF-Const.pdf"
+      }
+    ]
+  },
+  {
+    "id": "upsc-cse",
+    "name": "Civil Services Examination",
+    "shortName": "UPSC CSE",
+    "category": "Government Jobs",
+    "conductingBody": "UPSC",
+    "level": "national",
+    "eligibility": "graduate",
+    "mode": "offline",
+    "frequency": "annual",
+    "applicantsApprox": 992599,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "tentative",
+    "officialUrl": "https://www.upsc.gov.in/active-examinations/",
+    "sourceUrl": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
+    "lastVerified": "2026-12-09",
+    "description": "IAS, IPS, Indian Foreign Service and other notified civil services",
+    "aliases": [
+      "IAS exam",
+      "UPSC Civil Services"
+    ],
+    "applicantsSource": {
+      "cycle": "2024 Prelims",
+      "measure": "applications",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2123422&lang=2&reg=48"
+    },
+    "stages": [
+      {
+        "id": "prelims",
+        "name": "Preliminary examination",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": "2027-01-13",
+          "registrationEnd": "2027-02-02",
+          "admitCard": null,
+          "examStart": "2027-05-23",
+          "examEnd": "2027-05-23",
+          "result": null
+        },
+        "dateStatus": "tentative",
+        "sourceUrl": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
+        "sharedEventId": "upsc-civil-services-prelims-2027"
+      },
+      {
+        "id": "mains",
+        "name": "Main examination",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": "2027-08-20",
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "tentative",
+        "sourceUrl": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
+        "notes": "The calendar lists five exam days. The detailed timetable is pending."
+      }
+    ]
+  },
+  {
+    "id": "upsc-ifos",
+    "name": "Indian Forest Service Examination",
+    "shortName": "UPSC IFoS",
+    "category": "Government Jobs",
+    "conductingBody": "UPSC",
+    "level": "national",
+    "eligibility": "graduate",
+    "mode": "offline",
+    "frequency": "annual",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "tentative",
+    "officialUrl": "https://www.upsc.gov.in/active-examinations/",
+    "sourceUrl": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
+    "lastVerified": "2026-12-09",
+    "description": "Indian Forest Service recruitment. Shares the Civil Services preliminary exam and has its own mains.",
+    "eligibilityNotes": "A degree in prescribed subjects, agriculture, forestry or engineering is required.",
+    "stages": [
+      {
+        "id": "prelims",
+        "name": "Preliminary examination",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": "2027-01-13",
+          "registrationEnd": "2027-02-02",
+          "admitCard": null,
+          "examStart": "2027-05-23",
+          "examEnd": "2027-05-23",
+          "result": null
+        },
+        "dateStatus": "tentative",
+        "sourceUrl": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
+        "sharedEventId": "upsc-civil-services-prelims-2027"
+      },
+      {
+        "id": "mains",
+        "name": "Main examination",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": "2027-11-21",
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "tentative",
+        "sourceUrl": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
+        "notes": "The calendar lists seven exam days. The detailed timetable is pending."
+      }
+    ]
+  },
+  {
+    "id": "upsc-nda-na",
+    "name": "National Defence Academy and Naval Academy Examination",
+    "shortName": "UPSC NDA & NA",
+    "category": "Defence",
+    "conductingBody": "UPSC",
+    "level": "national",
+    "eligibility": "12th pass",
+    "mode": "offline",
+    "frequency": "twice a year",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "tentative",
+    "officialUrl": "https://www.upsc.gov.in/active-examinations/",
+    "sourceUrl": "https://www.upsc.gov.in/active-examinations/national-defence-academy-and-naval-academy-examination-i-2027/",
+    "lastVerified": "2026-12-09",
+    "description": "Officer training entry through the National Defence Academy and Indian Naval Academy",
+    "eligibilityNotes": "Subject requirements vary by academy and wing.",
+    "stages": [
+      {
+        "id": "cycle-1",
+        "name": "Examination I",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": "2026-12-02",
+          "registrationEnd": "2026-12-22",
+          "admitCard": null,
+          "examStart": "2027-04-11",
+          "examEnd": "2027-04-11",
+          "result": null
+        },
+        "dateStatus": "confirmed",
+        "sourceUrl": "https://www.upsc.gov.in/active-examinations/national-defence-academy-and-naval-academy-examination-i-2027/"
+      },
+      {
+        "id": "cycle-2",
+        "name": "Examination II",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": "2027-05-12",
+          "registrationEnd": "2027-06-01",
+          "admitCard": null,
+          "examStart": "2027-09-19",
+          "examEnd": "2027-09-19",
+          "result": null
+        },
+        "dateStatus": "tentative",
+        "sourceUrl": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf"
+      }
+    ]
+  },
+  {
+    "id": "upsc-cds",
+    "name": "Combined Defence Services Examination",
+    "shortName": "UPSC CDS",
+    "category": "Defence",
+    "conductingBody": "UPSC",
+    "level": "national",
+    "eligibility": "graduate",
+    "mode": "offline",
+    "frequency": "twice a year",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "tentative",
+    "officialUrl": "https://www.upsc.gov.in/active-examinations/",
+    "sourceUrl": "https://www.upsc.gov.in/active-examinations/combined-defence-services-examination-i-2027/",
+    "lastVerified": "2026-12-09",
+    "description": "Graduate entry to officer training academies",
+    "stages": [
+      {
+        "id": "cycle-1",
+        "name": "Examination I",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": "2026-12-02",
+          "registrationEnd": "2026-12-22",
+          "admitCard": null,
+          "examStart": "2027-04-11",
+          "examEnd": "2027-04-11",
+          "result": null
+        },
+        "dateStatus": "confirmed",
+        "sourceUrl": "https://www.upsc.gov.in/active-examinations/combined-defence-services-examination-i-2027/"
+      },
+      {
+        "id": "cycle-2",
+        "name": "Examination II",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": "2027-05-12",
+          "registrationEnd": "2027-06-01",
+          "admitCard": null,
+          "examStart": "2027-09-19",
+          "examEnd": "2027-09-19",
+          "result": null
+        },
+        "dateStatus": "tentative",
+        "sourceUrl": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf"
+      }
+    ]
+  },
+  {
+    "id": "upsc-capf-ac",
+    "name": "Central Armed Police Forces (Assistant Commandants) Examination",
+    "shortName": "UPSC CAPF AC",
+    "category": "Defence",
+    "conductingBody": "UPSC",
+    "level": "national",
+    "eligibility": "graduate",
+    "mode": "offline",
+    "frequency": "annual",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": "2027-02-17",
+      "registrationEnd": "2027-03-09",
+      "admitCard": null,
+      "examStart": "2027-07-04",
+      "examEnd": "2027-07-04",
+      "result": null
+    },
+    "dateStatus": "tentative",
+    "officialUrl": "https://www.upsc.gov.in/active-examinations/",
+    "sourceUrl": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
+    "lastVerified": "2026-12-09",
+    "description": "Assistant Commandant posts in participating central armed police forces",
+    "cycle": "2027"
+  },
+  {
+    "id": "upsc-ese",
+    "name": "Engineering Services Examination",
+    "shortName": "UPSC ESE",
+    "category": "Government Jobs",
+    "conductingBody": "UPSC",
+    "level": "national",
+    "eligibility": "graduate",
+    "mode": "offline",
+    "frequency": "annual",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "tentative",
+    "officialUrl": "https://www.upsc.gov.in/active-examinations/",
+    "sourceUrl": "https://www.upsc.gov.in/active-examinations/engineering-services-preliminary-examination-2027/",
+    "lastVerified": "2026-12-09",
+    "description": "Engineering posts in notified government services",
+    "aliases": [
+      "Engineering Services",
+      "IES Engineering"
+    ],
+    "stages": [
+      {
+        "id": "prelims",
+        "name": "Preliminary examination",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": "2026-09-16",
+          "registrationEnd": "2026-10-06",
+          "admitCard": null,
+          "examStart": "2027-01-31",
+          "examEnd": "2027-01-31",
+          "result": null
+        },
+        "dateStatus": "confirmed",
+        "sourceUrl": "https://www.upsc.gov.in/active-examinations/engineering-services-preliminary-examination-2027/"
+      },
+      {
+        "id": "mains",
+        "name": "Main examination",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": "2027-06-18",
+          "examEnd": "2027-06-18",
+          "result": null
+        },
+        "dateStatus": "tentative",
+        "sourceUrl": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf"
+      }
+    ]
+  },
+  {
+    "id": "upsc-cms",
+    "name": "Combined Medical Services Examination",
+    "shortName": "UPSC CMS",
+    "category": "Government Jobs",
+    "conductingBody": "UPSC",
+    "level": "national",
+    "eligibility": "graduate",
+    "mode": "online",
+    "frequency": "annual",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": "2027-03-03",
+      "registrationEnd": "2027-03-23",
+      "admitCard": null,
+      "examStart": "2027-07-18",
+      "examEnd": "2027-07-18",
+      "result": null
+    },
+    "dateStatus": "tentative",
+    "officialUrl": "https://www.upsc.gov.in/active-examinations/",
+    "sourceUrl": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf",
+    "lastVerified": "2026-12-09",
+    "description": "Medical officer posts in notified government organisations",
+    "eligibilityNotes": "MBBS requirements apply. See the cycle notice for rules on final-year candidates and internships.",
+    "cycle": "2027"
+  },
+  {
+    "id": "afcat",
+    "name": "Air Force Common Admission Test",
+    "shortName": "AFCAT",
+    "category": "Defence",
+    "conductingBody": "Indian Air Force",
+    "level": "national",
+    "eligibility": "graduate",
+    "mode": "online",
+    "frequency": "twice a year",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "confirmed",
+    "officialUrl": "https://careerairforce.gov.in/",
+    "sourceUrl": "https://careerairforce.gov.in/sites/default/files/2026-11/Notification-for-AFCAT-2027.pdf",
+    "lastVerified": "2026-12-09",
+    "description": "Indian Air Force officer entry to notified Flying and Ground Duty branches",
+    "stages": [
+      {
+        "id": "cycle-1",
+        "name": "AFCAT 01/2027",
+        "cycle": "01/2027",
+        "dates": {
+          "registrationStart": "2026-11-12",
+          "registrationEnd": "2026-12-11",
+          "admitCard": null,
+          "examStart": "2027-01-31",
+          "examEnd": "2027-01-31",
+          "result": null
+        },
+        "dateStatus": "confirmed",
+        "sourceUrl": "https://careerairforce.gov.in/sites/default/files/2026-11/Notification-for-AFCAT-2027.pdf",
+        "notes": "The notice says e-admit cards will be issued four days before the examination."
+      },
+      {
+        "id": "cycle-2",
+        "name": "AFCAT 02/2027",
+        "cycle": "02/2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://careerairforce.gov.in/"
+      }
+    ]
+  },
+  {
+    "id": "ibps-so",
+    "name": "Common Recruitment Process for Specialist Officers",
+    "shortName": "IBPS SO",
+    "category": "Banking",
+    "conductingBody": "IBPS",
+    "level": "national",
+    "eligibility": "graduate",
+    "mode": "online",
+    "frequency": "annual",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://www.ibps.in/index.php/recruitment/",
+    "sourceUrl": "https://www.ibps.in/index.php/specialist-officers-xvi/",
+    "lastVerified": "2026-12-09",
+    "description": "Specialist officer posts in participating public-sector banks.",
+    "eligibilityLevels": [
+      "graduate",
+      "postgraduate"
+    ],
+    "stages": [
+      {
+        "id": "prelims",
+        "name": "Preliminary examination",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://www.ibps.in/index.php/specialist-officers-xvi/"
+      },
+      {
+        "id": "mains",
+        "name": "Main examination",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://www.ibps.in/index.php/specialist-officers-xvi/"
+      }
+    ]
+  },
+  {
+    "id": "ibps-po",
+    "name": "Probationary Officers and Management Trainees",
+    "shortName": "IBPS PO/MT",
+    "category": "Banking",
+    "conductingBody": "IBPS",
+    "level": "national",
+    "eligibility": "graduate",
+    "mode": "online",
+    "frequency": "annual",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://www.ibps.in/index.php/recruitment/",
+    "sourceUrl": "https://www.ibps.in/index.php/management-trainees-xvi/",
+    "lastVerified": "2026-12-09",
+    "description": "Officer recruitment in participating public-sector banks",
+    "stages": [
+      {
+        "id": "prelims",
+        "name": "Preliminary examination",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://www.ibps.in/index.php/management-trainees-xvi/"
+      },
+      {
+        "id": "mains",
+        "name": "Main examination",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://www.ibps.in/index.php/management-trainees-xvi/"
+      }
+    ]
+  },
+  {
+    "id": "ibps-csa",
+    "name": "Customer Service Associates",
+    "shortName": "IBPS CSA",
+    "category": "Banking",
+    "conductingBody": "IBPS",
+    "level": "national",
+    "eligibility": "graduate",
+    "mode": "online",
+    "frequency": "annual",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://www.ibps.in/index.php/recruitment/",
+    "sourceUrl": "https://www.ibps.in/wp-content/uploads/IBPS_CALENDAR_2026-27_final.pdf",
+    "lastVerified": "2026-12-09",
+    "description": "Customer service and clerical-cadre recruitment in participating public-sector banks",
+    "aliases": [
+      "IBPS Clerk"
+    ],
+    "stages": [
+      {
+        "id": "prelims",
+        "name": "Preliminary examination",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://www.ibps.in/wp-content/uploads/IBPS_CALENDAR_2026-27_final.pdf"
+      },
+      {
+        "id": "mains",
+        "name": "Main examination",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://www.ibps.in/wp-content/uploads/IBPS_CALENDAR_2026-27_final.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ibps-rrb-officer-scale-1",
+    "name": "Regional Rural Banks Officer Scale I",
+    "shortName": "IBPS RRB Officer Scale I",
+    "category": "Banking",
+    "conductingBody": "IBPS",
+    "level": "national",
+    "eligibility": "graduate",
+    "mode": "online",
+    "frequency": "annual",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://www.ibps.in/index.php/recruitment/",
+    "sourceUrl": "https://www.ibps.in/index.php/rural-bank-xv/",
+    "lastVerified": "2026-12-09",
+    "description": "Entry-level officer recruitment in participating regional rural banks",
+    "aliases": [
+      "IBPS RRB PO"
+    ],
+    "stages": [
+      {
+        "id": "prelims",
+        "name": "Preliminary examination",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://www.ibps.in/index.php/rural-bank-xv/"
+      },
+      {
+        "id": "mains",
+        "name": "Main examination",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://www.ibps.in/index.php/rural-bank-xv/"
+      }
+    ]
+  },
+  {
+    "id": "ibps-rrb-office-assistant",
+    "name": "Office Assistants (Multipurpose)",
+    "shortName": "IBPS RRB Office Assistant",
+    "category": "Banking",
+    "conductingBody": "IBPS",
+    "level": "national",
+    "eligibility": "graduate",
+    "mode": "online",
+    "frequency": "annual",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "tentative",
+    "officialUrl": "https://www.ibps.in/index.php/recruitment/",
+    "sourceUrl": "https://www.ibps.in/wp-content/uploads/IBPS_CALENDAR_2026-27_final.pdf",
+    "lastVerified": "2026-12-09",
+    "description": "Clerical and customer-facing recruitment in participating regional rural banks",
+    "aliases": [
+      "IBPS RRB Clerk"
+    ],
+    "stages": [
+      {
+        "id": "crp-xv-prelims",
+        "name": "Prelims",
+        "cycle": "CRP RRBs XV",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": "2026-12-06",
+          "examEnd": "2026-12-13",
+          "result": null
+        },
+        "dateStatus": "tentative",
+        "sourceUrl": "https://www.ibps.in/wp-content/uploads/IBPS_CALENDAR_2026-27_final.pdf",
+        "examDates": [
+          "2026-12-06",
+          "2026-12-12",
+          "2026-12-13"
+        ]
+      },
+      {
+        "id": "crp-xv-mains",
+        "name": "Mains",
+        "cycle": "CRP RRBs XV",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": "2027-01-30",
+          "examEnd": "2027-01-30",
+          "result": null
+        },
+        "dateStatus": "tentative",
+        "sourceUrl": "https://www.ibps.in/wp-content/uploads/IBPS_CALENDAR_2026-27_final.pdf"
+      },
+      {
+        "id": "prelims",
+        "name": "Preliminary examination",
+        "cycle": "2027 next recruitment cycle",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://www.ibps.in/index.php/rural-bank-xv/"
+      },
+      {
+        "id": "mains",
+        "name": "Main examination",
+        "cycle": "2027 next recruitment cycle",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://www.ibps.in/index.php/rural-bank-xv/"
+      }
+    ]
+  },
+  {
+    "id": "sbi-po",
+    "name": "State Bank of India Probationary Officers",
+    "shortName": "SBI PO",
+    "category": "Banking",
+    "conductingBody": "SBI",
+    "level": "national",
+    "eligibility": "graduate",
+    "mode": "online",
+    "frequency": "annual",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://sbi.bank.in/web/careers/probationary-officers",
+    "sourceUrl": "https://sbi.bank.in/csfile/18062026_1_Detailed_Adv.2026.pdf",
+    "lastVerified": "2026-12-09",
+    "description": "Officer recruitment at SBI",
+    "stages": [
+      {
+        "id": "prelims",
+        "name": "Preliminary examination",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://sbi.bank.in/csfile/18062026_1_Detailed_Adv.2026.pdf"
+      },
+      {
+        "id": "mains",
+        "name": "Main examination",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://sbi.bank.in/csfile/18062026_1_Detailed_Adv.2026.pdf"
+      }
+    ]
+  },
+  {
+    "id": "sbi-clerk",
+    "name": "Junior Associates (Customer Support and Sales)",
+    "shortName": "SBI Clerk",
+    "category": "Banking",
+    "conductingBody": "SBI",
+    "level": "national",
+    "eligibility": "graduate",
+    "mode": "online",
+    "frequency": "by recruitment cycle",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://sbi.bank.in/web/careers/junior-associate",
+    "sourceUrl": "https://sbi.bank.in/web/careers/junior-associate",
+    "lastVerified": "2026-12-09",
+    "description": "Clerical-cadre recruitment at SBI",
+    "aliases": [
+      "SBI Junior Associate"
+    ],
+    "stages": [
+      {
+        "id": "prelims",
+        "name": "Preliminary examination",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://sbi.bank.in/web/careers/junior-associate"
+      },
+      {
+        "id": "mains",
+        "name": "Main examination",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://sbi.bank.in/web/careers/junior-associate"
+      }
+    ]
+  },
+  {
+    "id": "rbi-grade-b",
+    "name": "Officers in Grade B, General cadre",
+    "shortName": "RBI Grade B (General)",
+    "category": "Banking",
+    "conductingBody": "RBI",
+    "level": "national",
+    "eligibility": "graduate",
+    "mode": "online",
+    "frequency": "by recruitment cycle",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://www.rbi.org.in/scripts/BS_ViewContent.aspx?Id=4997",
+    "sourceUrl": "https://www.rbi.org.in/scripts/BS_ViewContent.aspx?Id=4997",
+    "lastVerified": "2026-12-09",
+    "description": "Officer recruitment in the Reserve Bank of India’s General cadre",
+    "eligibilityLevels": [
+      "graduate",
+      "postgraduate"
+    ],
+    "stages": [
+      {
+        "id": "phase-1",
+        "name": "Phase I",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://www.rbi.org.in/scripts/BS_ViewContent.aspx?Id=4997"
+      },
+      {
+        "id": "phase-2",
+        "name": "Phase II",
+        "cycle": "2027",
+        "dates": {
+          "registrationStart": null,
+          "registrationEnd": null,
+          "admitCard": null,
+          "examStart": null,
+          "examEnd": null,
+          "result": null
+        },
+        "dateStatus": "unannounced",
+        "sourceUrl": "https://www.rbi.org.in/scripts/BS_ViewContent.aspx?Id=4997"
+      }
+    ]
+  },
+  {
+    "id": "ctet",
+    "name": "Central Teacher Eligibility Test",
+    "shortName": "CTET",
+    "category": "Teaching",
+    "conductingBody": "CBSE",
+    "level": "national",
+    "eligibility": "12th pass",
+    "mode": "offline",
+    "frequency": "periodic",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://ctet.nic.in/information-bulletin/",
+    "sourceUrl": "https://ctet.nic.in/information-bulletin/",
+    "lastVerified": "2026-12-09",
+    "description": "Teacher eligibility for classes I–V through Paper I and classes VI–VIII through Paper II, where CTET is accepted",
+    "eligibilityLevels": [
+      "12th pass",
+      "graduate"
+    ],
+    "eligibilityNotes": "Teacher-education qualifications are required. Check the rules for Paper I and Paper II.",
+    "historicalParticipation": {
+      "count": 1735333,
+      "cycle": "January 2024",
+      "measure": "Paper II registrations",
+      "sourceUrl": "https://www.cbse.gov.in/cbsenew/annual-report/Final_Annual_Report_2024_19112025.pdf#page=67"
+    },
+    "cycle": "2027"
+  },
+  {
+    "id": "ugc-net",
+    "name": "University Grants Commission National Eligibility Test",
+    "shortName": "UGC NET",
+    "category": "Teaching",
+    "conductingBody": "NTA",
+    "level": "national",
+    "eligibility": "postgraduate",
+    "mode": "online",
+    "frequency": "twice a year",
+    "applicantsApprox": 1019751,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://ugcnet.nta.ac.in/",
+    "sourceUrl": "https://ugcnet.nta.ac.in/",
+    "lastVerified": "2026-12-09",
+    "description": "Eligibility for Junior Research Fellowship, Assistant Professor and/or PhD admission according to the result category",
+    "eligibilityLevels": [
+      "graduate",
+      "postgraduate"
+    ],
+    "eligibilityNotes": "Master’s or equivalent is the main route. Certain four-year bachelor’s holders may qualify for JRF and PhD admission under the bulletin.",
+    "applicantsSource": {
+      "cycle": "June 2025",
+      "measure": "registrations",
+      "sourceUrl": "https://ugcnet.nta.ac.in/images/press_release_ugc_net_june_2025.pdf"
+    },
+    "cycle": "2027"
+  },
+  {
+    "id": "csir-net",
+    "name": "Council of Scientific and Industrial Research–University Grants Commission National Eligibility Test",
+    "shortName": "CSIR NET",
+    "category": "Teaching",
+    "conductingBody": "NTA",
+    "level": "national",
+    "eligibility": "postgraduate",
+    "mode": "online",
+    "frequency": "twice a year",
+    "applicantsApprox": null,
+    "dates": {
+      "registrationStart": null,
+      "registrationEnd": null,
+      "admitCard": null,
+      "examStart": null,
+      "examEnd": null,
+      "result": null
+    },
+    "dateStatus": "unannounced",
+    "officialUrl": "https://csirnet.nta.ac.in/",
+    "sourceUrl": "https://csirnet.nta.ac.in/",
+    "lastVerified": "2026-12-09",
+    "description": "JRF, Assistant Professor and/or PhD admission eligibility in covered science subjects according to the result category",
+    "aliases": [
+      "Joint CSIR–UGC NET"
+    ],
+    "eligibilityLevels": [
+      "graduate",
+      "postgraduate"
+    ],
+    "eligibilityNotes": "Subject-specific degree and marks requirements apply. Certain four-year bachelor’s holders are eligible under the bulletin.",
+    "cycle": "2027"
+  }
+]
