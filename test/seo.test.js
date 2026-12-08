@@ -47,7 +47,10 @@ test('production build exposes the calendar, directory, and every exam in HTML',
     assert.ok(html.includes(`property="og:image" content="${site}social-card.png"`), path);
     assert.ok(sitemap.includes(`<loc>${site}${path}</loc>`), path);
     assert.ok(html.includes(exam.officialUrl.replaceAll('&', '&amp;')), path);
-    assert.doesNotMatch(html, /<script type="module"/);
+    const scripts = [...html.matchAll(/<script type="module"[^>]*src="([^"]+)"/g)];
+    assert.equal(scripts.length, 1, path);
+    assert.match(scripts[0][1], /^\/exam-calendar\/assets\/exam-analytics-.*\.js$/);
+    assert.ok(existsSync(join(output, scripts[0][1].slice('/exam-calendar/'.length))), path);
     titles.add(html.match(/<title>([^<]+)<\/title>/)?.[1]);
   }
   assert.equal(titles.size, exams.length);

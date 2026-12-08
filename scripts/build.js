@@ -9,6 +9,7 @@ const { values } = parseArgs({ options: { outDir: { type: 'string', default: 'di
 const output = resolve(values.outDir);
 const mode = 'production';
 const siteUrl = getSiteUrl(mode);
+const examAnalyticsEntry = 'src/exam-analytics.js';
 const escape = text => text.replace(/[&<>"']/g, character => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
 })[character]);
@@ -64,20 +65,33 @@ function metadata(page) {
   return tags.join('\n    ');
 }
 
-function renderHtml(template, page) {
+function renderHtml(template, page, examAnalyticsUrl) {
   const rootAttributes = page.page ? ` data-page="${page.page}" data-today="${page.today}"` : '';
   let html = template
     .replace(/<title>[^<]*<\/title>/, () => `<title>${escape(page.title)}</title>`)
     .replace(/<meta name="description"[^>]*>/, () => `<meta name="description" content="${escape(page.description)}" />`)
     .replace('<!--page-metadata-->', () => metadata(page))
     .replace('<div id="root"></div>', () => `<div id="root"${rootAttributes}>${page.content}</div>`);
-  if (!page.page) html = html.replace(/\s*<script type="module"[^>]*><\/script>/g, '');
+  if (!page.page) {
+    html = html
+      .replace(/<script type="module"[^>]*><\/script>/,
+        () => `<script type="module" src="${escape(examAnalyticsUrl)}"></script>`)
+      .replace(/\s*<link rel="modulepreload"[^>]*>/g, '');
+  }
   return html;
 }
 
 const serverOutput = await mkdtemp(join(process.cwd(), 'node_modules', '.exam-prerender-'));
 try {
-  await build({ mode, build: { outDir: output, emptyOutDir: true } });
+  await build({
+    mode,
+    build: {
+      outDir: output,
+      emptyOutDir: true,
+      manifest: true,
+      rolldownOptions: { input: ['index.html', examAnalyticsEntry] },
+    },
+  });
   await build({
     mode,
     publicDir: false,
@@ -90,11 +104,13 @@ try {
 
   const { renderPages } = await import(pathToFileURL(join(serverOutput, 'prerender.mjs')).href);
   const template = await readFile(join(output, 'index.html'), 'utf8');
+  const manifest = JSON.parse(await readFile(join(output, '.vite', 'manifest.json'), 'utf8'));
+  const examAnalyticsUrl = `${siteUrl?.pathname ?? '/'}${manifest[examAnalyticsEntry].file}`;
   const pages = renderPages();
   for (const page of pages) {
     const directory = join(output, page.path);
     await mkdir(directory, { recursive: true });
-    await writeFile(join(directory, 'index.html'), renderHtml(template, page));
+    await writeFile(join(directory, 'index.html'), renderHtml(template, page, examAnalyticsUrl));
   }
 
   const sitemapUrl = siteUrl && new URL('sitemap.xml', siteUrl).href;

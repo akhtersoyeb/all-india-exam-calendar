@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react';
 import { useEffect, useRef, useState } from 'react';
 import {
   ArrowRight, ArrowUpRight, CalendarDays, ChevronDown, ChevronLeft, ChevronRight,
@@ -308,6 +309,7 @@ export function App({ page, initialToday }) {
       <ExamDetails exam={details?.exam} activeEvent={details?.activeEvent} relatedExams={detailExams}
         onSelectExam={exam => setDetails(current => ({ ...current, exam }))} onClose={() => setDetails(null)}
         returnFocus={() => opener.current?.focus()} />
+      <Analytics configString={import.meta.env.VERCEL_OBSERVABILITY_CLIENT_CONFIG} />
     </>
   );
 }
