@@ -3,6 +3,8 @@ import { createRoot, hydrateRoot } from 'react-dom/client';
 import exams from '../top-50-exams-india.json';
 import { App } from './app.jsx';
 import { todayInIndia } from './calendar.js';
+import './posthog.js';
+import './link-tracking.js';
 import { ExamPage } from './components/exam-details.jsx';
 import { catalogPath, examPath } from './routes.js';
 import './styles.css';

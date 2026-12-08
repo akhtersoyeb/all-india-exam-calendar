@@ -14,6 +14,7 @@ import { ExamDetails, Status } from './components/exam-details.jsx';
 import { Button } from './components/ui/button.jsx';
 import { SiteFooter, SiteHeader } from './components/site-chrome.jsx';
 import { catalogPath, examPath } from './routes.js';
+import posthog from './posthog.js';
 
 const unique = values => [...new Set(values)].sort((a, b) => a.localeCompare(b, 'en-IN', { numeric: true }));
 const asOptions = values => values.map(value => [value, value.charAt(0).toUpperCase() + value.slice(1)]);
@@ -195,8 +196,10 @@ export function App({ page, initialToday }) {
         setMonth(saved.month);
         setPickedDate(saved.pickedDate);
       }
+      posthog.logger.info('planner state restored', { page, view: saved.view });
     } catch {
       // Navigation still works when the browser blocks session storage.
+      posthog.logger.warn('planner state restore failed', { page });
     }
   }, [initialToday, page, months]);
 
@@ -227,6 +230,17 @@ export function App({ page, initialToday }) {
     ? matching.filter(exam => relevantEvents.some(event => event.examIds.includes(exam.id)))
     : matching;
 
+  const searchTerm = (filters.search ?? '').trim();
+  const matchingCount = matching.length;
+  useEffect(() => {
+    if (searchTerm.length < 2) return undefined;
+    // Debounced so one search is one event; the text itself is never sent.
+    const timer = setTimeout(() => {
+      posthog.capture('exam_search_performed', { query_length: searchTerm.length, result_count: matchingCount, page });
+    }, 800);
+    return () => clearTimeout(timer);
+  }, [searchTerm]); // eslint-disable-line react-hooks/exhaustive-deps
+
   const nextEvents = [];
   const seenSeries = new Set();
   for (const event of visibleEvents) {
@@ -243,6 +257,14 @@ export function App({ page, initialToday }) {
 
   function openDetails(exam, activeEvent, click) {
     opener.current = click.currentTarget;
+    posthog.capture('exam_details_opened', {
+      exam_id: exam.id,
+      exam_category: exam.category,
+      source: activeEvent ? 'calendar_event' : 'catalog',
+      event_type: activeEvent?.type,
+      page,
+    });
+    posthog.logger.info('exam details opened', { exam_id: exam.id, page });
     setDetails({ exam, activeEvent });
   }
 
@@ -259,6 +281,21 @@ export function App({ page, initialToday }) {
     }
   }
 
+  function changeFilter(key, value) {
+    if (key !== 'search' && value) posthog.capture('exam_filter_changed', { filter_name: key, filter_value: value, page });
+    setFilters(current => ({ ...current, [key]: value }));
+  }
+
+  function clearFilters() {
+    posthog.capture('exam_filters_cleared', { active_filter_count: Object.values(filters).filter(Boolean).length, page });
+    setFilters({});
+  }
+
+  function changeView(value) {
+    if (value !== view) posthog.capture('calendar_view_changed', { view: value });
+    setView(value);
+  }
+
   const hasFilters = Object.values(filters).some(Boolean);
   const detailExams = details?.activeEvent?.examIds.filter(id => matchingIds.has(id)).map(id => examById.get(id)) ?? [];
   const matchCount = page === 'catalog' ? catalogItems.length : datedMatches;
@@ -271,7 +308,7 @@ export function App({ page, initialToday }) {
     <>
       <CalendarDays size={25} strokeWidth={1.5} aria-hidden="true" />
       <p>{emptyMessage}</p>
-      {hasFilters && <button type="button" className="text-link" onClick={() => setFilters({})}>Clear filters</button>}
+      {hasFilters && <button type="button" className="text-link" onClick={clearFilters}>Clear filters</button>}
       {page === 'calendar' && <a className="text-link" href={catalogPath} onClick={keepPlannerState}>Browse exams <ArrowRight size={15} /></a>}
     </>
   );
@@ -282,14 +319,14 @@ export function App({ page, initialToday }) {
       <SiteHeader page={page} onNavigate={keepPlannerState} />
       <main id="main" className="page-shell">
         <Hero page={page} examCount={sortedExams.length} />
-        <FilterBar options={options} filters={filters} setFilter={(key, value) => setFilters(current => ({ ...current, [key]: value }))}
-          onReset={() => setFilters({})} additional={additional} setAdditional={setAdditional}
+        <FilterBar options={options} filters={filters} setFilter={changeFilter}
+          onReset={clearFilters} additional={additional} setAdditional={setAdditional}
           matchLabel={matchLabel} />
         {page === 'catalog' ? <Catalog items={catalogItems} onOpen={openDetails} empty={empty} /> : (
           <div className="grid planner-grid">
             <section className="main calendar-panel" aria-label={view === 'month' ? 'Calendar' : 'Agenda'}>
               <CalendarToolbar month={month} months={months} setMonth={selectMonth} today={today}
-                onToday={() => { setMonth(today.slice(0, 7)); setPickedDate(today); }} view={view} onView={setView} />
+                onToday={() => { setMonth(today.slice(0, 7)); setPickedDate(today); }} view={view} onView={changeView} />
               <Legend />
               {view === 'month' ? (
                 <CalendarGrid month={month} grouped={grouped} activeDate={activeDate} today={today} onPickDate={pickDate}
@@ -301,7 +338,7 @@ export function App({ page, initialToday }) {
               </div>
             </section>
             <DayPanel activeDate={activeDate} items={grouped.get(activeDate) ?? []} remaining={nextEvents}
-              matchingIds={matchingIds} onOpenEvent={openEvent} onAgenda={() => setView('agenda')} panelRef={dayPanel} />
+              matchingIds={matchingIds} onOpenEvent={openEvent} onAgenda={() => changeView('agenda')} panelRef={dayPanel} />
           </div>
         )}
         <SiteFooter updated={updated} />
