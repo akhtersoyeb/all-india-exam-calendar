@@ -12,15 +12,15 @@ npm test
 npm run dev
 ```
 
-## Production
+## Deploy on Vercel
 
-Set `SITE_URL` to the public HTTPS URL when building. Use the same value when previewing a build hosted under a subpath.
+Import the Git repository into Vercel. The Vercel configuration runs the Vite build and serves its generated output automatically. It uses `https://india-exam-calendar.vercel.app` for canonical URLs, social previews and the sitemap. Set `SITE_URL` in the Vercel project if the production domain changes.
+
+To preview a production build locally, use the same site URL for both commands.
 
 ```sh
-SITE_URL=https://calendar.example.com/ npm run build
-SITE_URL=https://calendar.example.com/ npm run preview
+SITE_URL=https://india-exam-calendar.vercel.app npm run build
+SITE_URL=https://india-exam-calendar.vercel.app npm run preview
 ```
 
-Publish `dist/` on a static host. Serve directory indexes at paths such as `/exams/jee-main/` and return HTTP 404 for unknown URLs. Use the sitemap URL in `robots.txt` when submitting the deployed site to Google Search Console.
-
-A build without `SITE_URL` serves from `/` and omits the canonical URLs, absolute social metadata and sitemap. For a subpath deployment, set `SITE_URL` to the full base URL and publish the generated robots.txt directives at the host root, alongside any existing directives for that host.
+Once the site is live, submit `https://india-exam-calendar.vercel.app/sitemap.xml` in Google Search Console.
