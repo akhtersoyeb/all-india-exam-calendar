@@ -28,7 +28,6 @@ time { font-variant-numeric: tabular-nums; }
 .muted { color: var(--text-muted); }
 
 .page-shell { width: min(100% - 96px, 1280px); margin-inline: auto; }
-.startup-message { display: grid; justify-items: start; gap: 12px; padding-block: 40px; }
 
 .button {
   min-height: 40px;
@@ -61,9 +60,9 @@ time { font-variant-numeric: tabular-nums; }
 .brand { display: inline-flex; align-items: center; gap: 11px; font-size: 17px; font-weight: 700; letter-spacing: -0.025em; white-space: nowrap; }
 .brand-icon { display: grid; width: 33px; height: 33px; place-items: center; background: var(--red); }
 .topnav { display: flex; align-items: stretch; gap: 23px; }
-.topnav button { padding: 4px 1px 0; color: #c9c9c9; font-size: 13px; font-weight: 600; border-bottom: 3px solid transparent; }
-.topnav button[aria-current="page"] { color: var(--white); border-color: var(--red); }
-.topnav button:hover { color: var(--white); }
+.topnav a { display: flex; align-items: center; padding: 4px 1px 0; color: #c9c9c9; font-size: 13px; font-weight: 600; border-bottom: 3px solid transparent; }
+.topnav a[aria-current="page"] { color: var(--white); border-color: var(--red); }
+.topnav a:hover { color: var(--white); }
 .timezone { display: flex; align-items: center; gap: 7px; margin-left: auto; color: #d8d8d8; font-size: 12px; white-space: nowrap; }
 .timezone svg { color: #f87171; }
 .timezone > span { margin-left: -4px; }
@@ -238,7 +237,7 @@ h1 > span { color: var(--red); }
   .brand-icon { width: 27px; height: 27px; }
   .brand-icon svg { width: 17px; height: 17px; }
   .topnav { gap: 13px; }
-  .topnav button { font-size: 12px; }
+  .topnav a { font-size: 12px; }
   .timezone { display: none; }
   .hero { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 10px; padding: 23px 0 19px; }
   .hero > div:first-child { grid-column: span 8; }
@@ -281,5 +280,11 @@ h1 > span { color: var(--red); }
 
 @media (forced-colors: active) {
   .event-mark { border: 1px solid currentColor; }
-  .day-button[aria-pressed="true"], .topnav button[aria-current="page"] { border: 2px solid Highlight; }
+  .day-button[aria-pressed="true"], .topnav a[aria-current="page"] { border: 2px solid Highlight; }
 }
+
+.exam-page { max-width: 800px; }
+.exam-page-header { padding: 28px 0 20px; border-bottom: 1px solid var(--rule); }
+.exam-page-header .eyebrow { margin-top: 22px; }
+.exam-page-header h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.04; }
+.exam-page .sheet-body, .exam-page .sheet-footer { padding-inline: 0; }
