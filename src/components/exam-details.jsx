@@ -97,8 +97,8 @@ function ExamBody({ exam, children, standalone }) {
 function ExamSources({ exam, standalone }) {
   return (
     <div className="sheet-footer">
-      <Button asChild><a href={exam.officialUrl} target="_blank" rel="noreferrer">Official website <ExternalLink size={15} /></a></Button>
-      <a href={exam.sourceUrl} target="_blank" rel="noreferrer" className="text-link">Source notice <ArrowUpRight size={15} /></a>
+      <Button asChild><a href={exam.officialUrl} target="_blank" rel="noreferrer" data-track-link="official_website" data-exam-id={exam.id} data-surface={standalone ? 'exam_page' : 'details_sheet'}>Official website <ExternalLink size={15} /></a></Button>
+      <a href={exam.sourceUrl} target="_blank" rel="noreferrer" className="text-link" data-track-link="source_notice" data-exam-id={exam.id} data-surface={standalone ? 'exam_page' : 'details_sheet'}>Source notice <ArrowUpRight size={15} /></a>
       {!standalone && (
         <>
           <a href={examPath(exam)} className="text-link">Full exam page <ArrowUpRight size={15} /></a>
